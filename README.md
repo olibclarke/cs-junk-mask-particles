@@ -33,7 +33,7 @@ Connect the new `micrographs` output to Template Picker, supply templates for th
 After refining the next species, give its refinement as the particle source and the previous External job as the micrograph source. For example, if `J60` contains the first mask and `J75` is the second species refinement, use this command.
 
 ```bash
-python mask_picked_particles_on_micrographs.py P123 W1 J75 --micrographs 60
+python cs_junk_mask_particles.py P123 W1 J75 --micrographs 60
 ```
 
 The new output carries forward the previous active regions and adds the refined footprints for the second species. Use that output as the micrograph input for picking a third species. Use `--allow-unmatched-particles` with an explicitly selected exposure subset if the refinement contains additional micrographs.
