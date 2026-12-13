@@ -2,6 +2,8 @@
 
 Project refined particle footprints onto their source micrographs and exclude those regions during a subsequent round of template picking. The standalone script publishes a CryoSPARC External job with a `micrographs` output that combines the projected footprints with any active prior junk masks. It references the original micrograph files and carries their CTF and microscope metadata through to the picker.
 
+![Two original cryo-EM micrographs with projected vault footprints in cyan, existing junk in orange, and paired close-ups.](docs/particle-footprints.png)
+
 ## Setup
 
 Download `cs_junk_mask_particles.py` and run it with Python 3.10 or later on a host with read and write access to the CryoSPARC project directory. Junk-aware Template Picker requires CryoSPARC 5.1 or later. Install the matching minor release of cryosparc-tools. For a CryoSPARC 5.1 server, use the following commands.
